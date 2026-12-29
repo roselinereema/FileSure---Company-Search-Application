@@ -1,2 +1,2 @@
 AI tool-ChatGPT
-Conversation Link-https://chatgpt.com/c/6b328748-fde0-83ee-9594-24fc0e359657
+Conversation Link-https://chatgpt.com/share/6b33d242-3098-83ec-8cb8-a2a5ecd72fb9?ogimg=plain
