@@ -1,3 +1,2 @@
-# AI-assisted development notes
-
-Use this folder to keep prompts, design decisions and AI-assisted development notes for the FileSure project. No generated company data is stored here.
+AI tool-ChatGPT
+Conversation Link-https://chatgpt.com/s/t_6b33cbc28bb08191891acddc683109e5
